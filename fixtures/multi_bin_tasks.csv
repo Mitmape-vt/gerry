@@ -1,0 +1,8 @@
+id,bin,planned_start,wcet,actual_duration,release,deadline,after_id,min_gap,pre_state,post_state,energy_required,energy_delta,cpu_units,memory_units,power_watts,fail_first,required_mask
+1,0,0,2,2,0,100,2,1,OFF,OFF,0,0,0,0,10,0,3
+2,1,0,3,3,0,100,0,0,OFF,OFF,0,0,0,0,10,0,2
+3,2,0,5,5,0,100,0,0,OFF,OFF,0,0,0,0,10,0,4
+4,3,0,7,7,0,100,0,0,OFF,OFF,0,0,0,0,10,0,8
+5,0,0,2,2,0,100,0,0,OFF,OFF,0,0,0,0,10,0,1
+6,1,0,2,2,0,100,0,0,OFF,OFF,0,0,0,0,10,0,2
+7,2,0,2,2,0,100,0,0,OFF,OFF,0,0,0,0,10,0,4

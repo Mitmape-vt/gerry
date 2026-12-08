@@ -1,0 +1,5 @@
+task_id,after_id,min_gap
+1,3,6
+1,4,0
+5,6,1
+5,7,2
